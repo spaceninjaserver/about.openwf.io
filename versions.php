@@ -71,14 +71,6 @@
 						<td>Steam&nbsp;release</td>
 						<td><a href="#3355344869077358827">Download</a></td>
 					</tr>
-					<tr id="44.1.0" data-magnet="magnet:?xt=urn:btih:64100dcae4e65b549ef8eac5408403ff9e487dea&dn=Warframe.2026.10.05.08.16_unpacked&xl=55734852236&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&ws=https%3A%2F%2Farchive.org%2Fdownload%2FWarframe-44.1.0%2F">
-						<td><code>2026.10.05.08.16/yWe<!-- 61Et8Lts5rLB+OcvP8A --></code></td>
-						<td>&lt;&nbsp;44.1.0</td>
-						<td>Iceblade&nbsp;of&nbsp;Narin:&nbsp;The&nbsp;Icebind</td>
-						<td><!-- Warframe.x64.exe needs to be dropped onto <a href="https://github.com/Sainan/Sideloadify/releases/latest/download/sideloadify.exe" download>sideloadify.exe</a> --></td>
-						<td>Café&nbsp;release</td>
-						<td><a href="#44.1.0">Download</a></td>
-					</tr>
 					<?php foreach ([
 							"2026.09.30.14.45/Rc-"/*z7J92eRikCYiXffFybg*/ => "44.0.3",
 							"2026.09.28.13.06/9bg"/*t3wyhtNwhG1cDTBNKhA*/ => "44.0.2",
@@ -159,14 +151,6 @@
 						<td><!-- Warframe.x64.exe needs to be dropped onto <a href="https://github.com/Sainan/Sideloadify/releases/latest/download/sideloadify.exe" download>sideloadify.exe</a> --></td>
 						<td>Steam&nbsp;release</td>
 						<td><a href="#7152156997008129783">Download</a></td>
-					</tr>
-					<tr id="43.0.0" data-magnet="magnet:?xt=urn:btih:592a3ced6f3c843e16475a54796366d0e70730bb&dn=Warframe.2026.06.16.07.07_unpacked&xl=56274323019&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&ws=https%3A%2F%2Farchive.org%2Fdownload%2FWarframe-43.0.0%2F">
-						<td><code>2026.06.16.07.07/RPC<!-- sGoOSAT27+2UxicxMXQ --></code></td>
-						<td>&lt;&nbsp;43.0.0</td>
-						<td>Jade&nbsp;Shadows:&nbsp;Constellations</td>
-						<td><!-- Warframe.x64.exe needs to be dropped onto <a href="https://github.com/Sainan/Sideloadify/releases/latest/download/sideloadify.exe" download>sideloadify.exe</a> --></td>
-						<td>Café&nbsp;release</td>
-						<td><a href="#43.0.0">Download</a></td>
 					</tr>
 					<?php foreach ([
 							"2026.05.13.13.07/k5j"/*Jr3W3pt8Z6zRKrEAl1Q*/ => "42.0.11",
@@ -296,14 +280,6 @@
 						<td>Steam&nbsp;release</td>
 						<td><a href="#4384985961440518177">Download</a></td>
 					</tr>
-					<tr id="40.0.0" data-magnet="magnet:?xt=urn:btih:d1b7a904290c8eb2047ec3dfffab38b849415e72&dn=Warframe.2025.10.14.09.16_unpacked&xl=50975976612&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&ws=https%3A%2F%2Farchive.org%2Fdownload%2FWarframe-40.0.0%2F">
-						<td><code>2025.10.14.09.16/7y0<!-- u3KRAahhqzYCsJ3hdFA --></code></td>
-						<td>&lt;&nbsp;40.0.0</td>
-						<td>The&nbsp;Vallis&nbsp;Undermind</td>
-						<td></td>
-						<td>Café&nbsp;release</td>
-						<td><a href="#40.0.0">Download</a></td>
-					</tr>
 					<tr id="39.1.3" data-base-manifest="8391191747297658560" data-mega="https://mega.nz/file/8oBnGRqJ#IDvZrtO8Um_WL4_CoU9xOnu3sXes8NTrq28oGv5dWpo" data-magnet="magnet:?xt=urn:btih:e4105678211028bb37a39d71fc4630fb169c71fe&dn=39.1.3.7z&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&ws=https://archive.org/download/OpenWF-Update-Patches/39.1.3.7z">
 						<td><code>2025.09.02.14.13/C1u<!-- uuxHFA5pFWj3h1OydPA --></code></td>
 						<td>=&nbsp;39.1.3</td>
@@ -360,14 +336,6 @@
 						<td>Steam&nbsp;release</td>
 						<td><a href="#6046892458385712496">Download</a></td>
 					</tr>
-					<tr id="38.6.0" data-magnet="magnet:?xt=urn:btih:f6a49e8bf27ac71a47740a91a593d46f7d5e7506&dn=Warframe.2025.05.16.19.10_unpacked&xl=49680916817&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&ws=https%3A%2F%2Farchive.org%2Fdownload%2FWarframe-38.6.0%2F">
-						<td><code>2025.05.16.19.10</code></td>
-						<td>&lt;&nbsp;38.6.0</td>
-						<td>Yareli&nbsp;Prime<!-- Login screen says "Techrot Encore" --></td>
-						<td></td>
-						<td>Café&nbsp;release</td>
-						<td><a href="#38.6.0">Download</a></td>
-					</tr>
 					<tr id="38.5.11" data-langs="en,ru,uk" data-drivers="dx11,dx12" data-magnet="magnet:?xt=urn:btih:89183353a366d99d6bdac480155a283e0d78b634&dn=38.5.11%20%28en%2C%20ru%2C%20uk%2C%20dx11%2C%20dx12%29&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&ws=https://archive.org/download/Warframe-38.5.11/" data-cat-labels="magnet:?xt=urn:btih:fa6915c393a7edc5f017bd5b62bfc9f77e15443b&dn=cat%20labels%20for%2038.5.11&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce">
 						<td><code>2025.04.15.15.16/wXl<!-- 4NfXQDSLFhnL2fuzMmw --></code></td>
 						<td>=&nbsp;38.5.11</td>
@@ -391,14 +359,6 @@
 						<td></td>
 						<td>Steam&nbsp;release</td>
 						<td><a href="#4212893560910494140">Download</a></td>
-					</tr>
-					<tr id="38.5.0" data-magnet="magnet:?xt=urn:btih:7ba85487ac82ec5ecc3c932f721383c0c6ea9efb&dn=Warframe.2025.03.14.10.59_unpacked&xl=49523234397&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&ws=https%3A%2F%2Farchive.org%2Fdownload%2FWarframe-38.5.0%2F">
-						<td><code>2025.03.14.10.59</code></td>
-						<td>&lt;&nbsp;38.5.0</td>
-						<td>Techrot&nbsp;Encore</td>
-						<td></td>
-						<td>Café&nbsp;release</td>
-						<td><a href="#38.5.0">Download</a></td>
 					</tr>
 					<tr id="38.0.12" data-langs="en" data-drivers="dx11,dx12" data-magnet="magnet:?xt=urn:btih:0cbc3f5d26065d6909536d0e322774fc53e4a91f&dn=38.0.12&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&ws=https://archive.org/download/Warframe-38.0.12/" data-cat-labels="magnet:?xt=urn:btih:fe2c9f14e6aa9b27cf1a67c5b54aafb78dc6ed66&dn=cat%20labels%20for%2038.0.12&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce">
 						<td><code>2025.02.19.16.14/tDP<!-- Tz4THsr61daFWpuxkfQ --></code></td>
