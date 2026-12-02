@@ -1669,10 +1669,13 @@
 						<td>100€</td>
 						<td>U7.3 - U15 Game Files</td>
 					</tr>
+					<tr>
+						<td>65€</td>
+						<td>Fixing Broken Pre-U18.2 Versions</td>
+					</tr>
 				</tbody>
 			</table>
-			<p>Join <a href="https://discord.gg/PNNZ3asUuY" target="_blank">our Discord</a> and read <a href="https://discord.com/channels/1108159019635462206/1108161984253415494/1445095000906924153" target="_blank">this announcement</a> for information on contributing a user installation.</p>
-			<p>There is another bounty active of 65€ per each broken Pre-U18.2 build getting fixed. If you want to add to these bounties, see <a href="https://discord.com/channels/1108159019635462206/1108161984253415494/1506991338904621088" target="_blank">this announcement</a>.</p>
+			<p>Join <a href="https://discord.gg/PNNZ3asUuY" target="_blank">our Discord</a> and read <a href="https://discord.com/channels/1108159019635462206/1108161984253415494/1445095000906924153" target="_blank">this announcement</a> for information on contributing a user installation. If you want to add to these bounties, see <a href="https://discord.com/channels/1108159019635462206/1108161984253415494/1506991338904621088" target="_blank">this announcement</a>.</p>
 			<h3>2013 Warframe</h3>
 			<p>As you're revisiting the earliest versions, some things to note:</p>
 			<ul>
