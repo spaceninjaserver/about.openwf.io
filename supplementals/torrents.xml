@@ -3,6 +3,21 @@
 	<channel>
 		<title>OpenWF Version Archive Torrents</title>
 					<item>
+				<title>[update patch] 44.1.x.7z</title>
+				<guid>urn:btih:2cb03c937402278e53dc7170422800c09cb376b5</guid>
+				<enclosure url="magnet:?xt=urn:btih:2cb03c937402278e53dc7170422800c09cb376b5&amp;dn=44.1.x.7z&amp;xl=1253898002&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;ws=https%3A%2F%2Farchive.org%2Fdownload%2FAniman8000s-Update-Patches%2F44.1.x.7z" type="application/x-bittorrent" />
+			</item>
+						<item>
+				<title>[update patch] 44.0.x.7z</title>
+				<guid>urn:btih:8e79e5a5396890343cf200e01c8782545ab93dad</guid>
+				<enclosure url="magnet:?xt=urn:btih:8e79e5a5396890343cf200e01c8782545ab93dad&amp;dn=44.0.x.7z&amp;xl=1469944213&amp;tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;ws=https%3A%2F%2Farchive.org%2Fdownload%2FAniman8000s-Update-Patches%2F44.0.x.7z" type="application/x-bittorrent" />
+			</item>
+						<item>
+				<title>[update patch] 44.0.x.7z</title>
+				<guid>urn:btih:8e79e5a5396890343cf200e01c8782545ab93dad</guid>
+				<enclosure url="magnet:?xt=urn:btih:8e79e5a5396890343cf200e01c8782545ab93dad&amp;dn=44.0.x.7z&amp;xl=1469944213&amp;tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;ws=https%3A%2F%2Farchive.org%2Fdownload%2FAniman8000s-Update-Patches%2F44.0.x.7z" type="application/x-bittorrent" />
+			</item>
+						<item>
 				<title>[update patch] 43.5.x.7z</title>
 				<guid>urn:btih:9547896cf5fb2363314ae572b963cd33d9cc8456</guid>
 				<enclosure url="magnet:?xt=urn:btih:9547896cf5fb2363314ae572b963cd33d9cc8456&amp;dn=43.5.x.7z&amp;xl=331067119&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&amp;ws=https%3A%2F%2Farchive.org%2Fdownload%2FAniman8000s-Update-Patches%2F43.5.x.7z" type="application/x-bittorrent" />
